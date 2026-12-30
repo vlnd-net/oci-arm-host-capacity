@@ -64,7 +64,7 @@ Copy the contents from textarea and save it to file with a name "config". I put 
 
 Clone this repository
 ```bash
-git clone https://github.com/hitrov/oci-arm-host-capacity.git
+git clone https://github.com/vlnd-net/oci-arm-host-capacity.git
 ```
 run
 ```bash
