@@ -61,6 +61,52 @@ Copy the contents from textarea and save it to file with a name "config". I put 
 ![Configuration File Preview](images/config-file-preview.png)
 
 ## Installation
+Install git
+
+```
+sudo apt install -y git
+```
+Configure Git
+```
+git config --global user.name "Your Name"
+git config --global user.email "your@email.com"
+```
+Install PHP
+```
+sudo apt install -y \
+php-cli \
+php-common \
+php-mysql \
+php-pgsql \
+php-curl \
+php-gd \
+php-mbstring \
+php-xml \
+php-zip \
+php-intl \
+php-bcmath \
+php-soap \
+php-readline \
+unzip \
+curl \
+ca-certificates
+```
+Download Composer
+```
+cd ~
+curl -sS https://getcomposer.org/installer -o composer-setup.php
+```
+Install Composer
+```
+sudo php composer-setup.php --install-dir=/usr/local/bin --filename=composer
+```
+
+Verifi
+```
+git --version
+php -v
+composer --version
+```
 
 Clone this repository
 ```bash
